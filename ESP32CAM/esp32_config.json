@@ -1,0 +1,6 @@
+{
+  "ip": "10.86.184.196",
+  "capture_port": 80,
+  "stream_url": "http://10.86.184.196:81/stream",
+  "capture_url": "http://10.86.184.196:80/capture"
+}
