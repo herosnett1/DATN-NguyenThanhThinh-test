@@ -8,17 +8,15 @@ class AppConfig {
   static const String mqttUsername = 'smarthome';
   static const String mqttPassword = 'Smarthome@2024';
 
-  // Python AI Server — IP lưu trong SharedPreferences, thay đổi qua Settings screen
-  static String get aiBaseUrl => DeviceConfigService.instance.aiBaseUrl;
-  static bool   get hasAiServer => DeviceConfigService.instance.hasAiIp;
+  // Trỏ thẳng về Server AI trên Render
+  static const String aiBaseUrl  = 'https://smarthome-face-ai.onrender.com';
+  static const bool   hasAiServer = true;
 
-  // Stream URL — trực tiếp từ ESP32-CAM, không qua relay
-  static String get streamUrl => DeviceConfigService.instance.streamUrl;
-
-  // Capture URL — trực tiếp từ ESP32-CAM
+  // Stream & Capture vẫn giữ nguyên trực tiếp từ ESP32-CAM trên LAN
+  static String get streamUrl  => DeviceConfigService.instance.streamUrl;
   static String get captureUrl => DeviceConfigService.instance.captureUrl;
 
-  // AI endpoints
+  // AI endpoints (tự động ghép với link Render)
   static String get enrollUrl  => '$aiBaseUrl/enroll';
   static String get deleteUrl  => '$aiBaseUrl/delete';
   static String get membersUrl => '$aiBaseUrl/members';

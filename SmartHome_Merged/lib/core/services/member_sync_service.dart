@@ -57,7 +57,7 @@ class MemberSyncService {
               'pose': pose,
             }),
           )
-          .timeout(const Duration(seconds: 10));
+          .timeout(const Duration(seconds: 60));
 
       if (res.statusCode == 200) return null;
       final body = jsonDecode(res.body);
